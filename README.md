@@ -4,7 +4,7 @@ Spendly is a mobile expense tracker for recording bills, scanning receipts, and 
 
 ## Features
 
-- Add, edit, categorize, and review bills
+- Add, edit, categorize, and review bills details.
 - Scan a receipt with the camera or import an image from the photo library
 - Extract receipt text on-device with ML Kit OCR, then review it before saving
 - View expense reports and share CSV or PDF exports
